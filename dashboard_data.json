@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 03:13",
+  "generated_at": "2026-12-26 03:04",
   "latest_date": "2026-12-25",
   "weighted_agg": 57.0,
   "crash_prob_median": 50.9,
@@ -192,7 +192,7 @@
       "name": "US Dollar Index",
       "category": "Cross-Asset",
       "crash_prob": 80.1,
-      "raw_value": 106.064,
+      "raw_value": 106.06,
       "crash_corr": 0.1069,
       "frequency": "Daily",
       "last_update": "2026-12-24",
@@ -210,7 +210,7 @@
       "id": "CU_AU_RATIO_INV",
       "name": "Copper / Gold Ratio",
       "category": "Cross-Asset",
-      "crash_prob": 6.8,
+      "crash_prob": 6.3,
       "raw_value": 0.0015,
       "crash_corr": 0.1058,
       "frequency": "Daily",
@@ -8029,7 +8029,7 @@
     },
     {
       "date": "2026-06-18",
-      "value": 33.37
+      "value": 33.38
     },
     {
       "date": "2026-06-19",
@@ -8289,7 +8289,7 @@
     },
     {
       "date": "2026-09-17",
-      "value": 35.66
+      "value": 35.67
     },
     {
       "date": "2026-09-18",
@@ -8569,11 +8569,11 @@
     },
     {
       "date": "2026-12-24",
-      "value": 57.06
+      "value": 57.04
     },
     {
       "date": "2026-12-25",
-      "value": 57.04
+      "value": 57.01
     }
   ],
   "median_history": [
@@ -16775,17 +16775,17 @@
     }
   ],
   "data_freshness": {
-    "market_data_age_days": 0,
+    "market_data_age_days": 1,
     "is_stale": false,
     "latest_market_date": "2026-12-25",
-    "generated_at_utc": "2026-12-25T03:13:28Z",
+    "generated_at_utc": "2026-12-26T03:04:07Z",
     "stale_sources": [
       "FRED",
       "Shiller_CAPE"
     ]
   },
   "build_metadata": {
-    "build_time": "2026-12-25 03:13:25",
+    "build_time": "2026-12-26 03:04:03",
     "dataset_shape": [
       17476,
       67
